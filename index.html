@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Keylogger Detection & Defense System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛡️ Advanced Keylogger Detection & Defense System</h1>
+            <p class="subtitle">Real-time monitoring and protection against keylogging threats</p>
+        </header>
+
+        <div class="status-bar">
+            <div class="status-item">
+                <span class="status-label">System Status:</span>
+                <span id="systemStatus" class="status-value active">ACTIVE</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">Threats Detected:</span>
+                <span id="threatCount" class="status-value threat">0</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">Keys Monitored:</span>
+                <span id="keyCount" class="status-value">0</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">Protection Level:</span>
+                <span id="protectionLevel" class="status-value protection">HIGH</span>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="dashboard-grid">
+                <div class="card detection-panel">
+                    <h2>🔍 Detection Engine</h2>
+                    <div class="detection-stats">
+                        <div class="stat-box">
+                            <div class="stat-value" id="suspiciousPatterns">0</div>
+                            <div class="stat-label">Suspicious Patterns</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value" id="timingAnomalies">0</div>
+                            <div class="stat-label">Timing Anomalies</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value" id="hookDetections">0</div>
+                            <div class="stat-label">Hook Detections</div>
+                        </div>
+                    </div>
+                    <div class="control-buttons">
+                        <button id="startBtn" class="btn btn-primary">Start Monitoring</button>
+                        <button id="stopBtn" class="btn btn-danger" disabled>Stop Monitoring</button>
+                        <button id="clearBtn" class="btn btn-secondary">Clear Logs</button>
+                    </div>
+                </div>
+
+                <div class="card threat-log">
+                    <h2>⚠️ Threat Log</h2>
+                    <div id="threatLog" class="log-container">
+                        <div class="log-empty">No threats detected yet. System is monitoring...</div>
+                    </div>
+                </div>
+
+                <div class="card activity-monitor">
+                    <h2>⌨️ Real-Time Activity Monitor</h2>
+                    <div id="activityMonitor" class="activity-container">
+                        <div class="activity-empty">Waiting for keyboard activity...</div>
+                    </div>
+                </div>
+
+                <div class="card defense-panel">
+                    <h2>🛡️ Defense Mechanisms</h2>
+                    <div class="defense-list">
+                        <div class="defense-item">
+                            <span class="defense-icon">✅</span>
+                            <span class="defense-name">Keystroke Timing Analysis</span>
+                            <span id="defense1" class="defense-status active">Active</span>
+                        </div>
+                        <div class="defense-item">
+                            <span class="defense-icon">✅</span>
+                            <span class="defense-name">Pattern Recognition</span>
+                            <span id="defense2" class="defense-status active">Active</span>
+                        </div>
+                        <div class="defense-item">
+                            <span class="defense-icon">✅</span>
+                            <span class="defense-name">Event Hook Detection</span>
+                            <span id="defense3" class="defense-status active">Active</span>
+                        </div>
+                        <div class="defense-item">
+                            <span class="defense-icon">✅</span>
+                            <span class="defense-name">Behavioral Analysis</span>
+                            <span id="defense4" class="defense-status active">Active</span>
+                        </div>
+                        <div class="defense-item">
+                            <span class="defense-icon">✅</span>
+                            <span class="defense-name">Real-Time Blocking</span>
+                            <span id="defense5" class="defense-status active">Active</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="notification-settings">
+            <h3>🔔 Notification Settings</h3>
+            <div class="settings-grid">
+                <label class="setting-item">
+                    <input type="checkbox" id="enableNotifications" checked>
+                    <span>Enable Browser Notifications</span>
+                </label>
+                <label class="setting-item">
+                    <input type="checkbox" id="enableSound" checked>
+                    <span>Enable Sound Alerts</span>
+                </label>
+                <label class="setting-item">
+                    <input type="checkbox" id="enableAutoBlock" checked>
+                    <span>Auto-Block Suspicious Activity</span>
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <div id="notificationToast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
